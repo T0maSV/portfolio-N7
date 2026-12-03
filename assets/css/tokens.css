@@ -1,0 +1,77 @@
+/* ==========================================================================
+   DESIGN TOKENS — single source of truth for colours, type, spacing, motion.
+   Direction (beta v2): sober and clean. Neutral greys, one accent colour,
+   thin rules, monospace labels. Cellular-network nods stay in the details
+   (hexagonal cells, sectors, signal bars) — never in the way of the content.
+   ========================================================================== */
+
+:root {
+  /* Typography — system stack (no web fonts: fast and GDPR-friendly) */
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+
+  /* Radii — small and consistent */
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --dur-fast: 150ms;
+  --dur: 260ms;
+  --dur-slow: 640ms;
+
+  /* Layout */
+  --header-h: 64px;
+  --maxw: 1360px;
+  --gutter: clamp(16px, 4vw, 56px);
+  --section-pad: clamp(88px, 12vw, 148px);
+  --block-gap: clamp(56px, 7vw, 96px);
+}
+
+/* ---------- Light theme ---------- */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f6f4;
+  --bg-2: #efefec;
+  --surface: #ffffff;
+  --surface-2: #f2f2ef;
+  --text: #15171a;
+  --text-2: #464b53;
+  --text-3: #7b8089;
+  --line: rgba(20, 23, 26, 0.09);
+  --line-2: rgba(20, 23, 26, 0.18);
+  --accent: #0b63ce;
+  --accent-rgb: 11, 99, 206;
+  --accent-contrast: #ffffff;
+  --hex-line: rgba(20, 23, 26, 0.075);
+  --hex-cell: rgba(11, 99, 206, 0.07);
+  --hex-site: rgba(20, 23, 26, 0.16);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.08);
+  --ok: #17804a;
+  --warn: #a86200;
+}
+
+/* ---------- Dark theme ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0d0f;
+  --bg-2: #101114;
+  --surface: #141518;
+  --surface-2: #1a1c20;
+  --text: #ececea;
+  --text-2: #a5a9b0;
+  --text-3: #70757d;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-2: rgba(255, 255, 255, 0.16);
+  --accent: #5aa7ff;
+  --accent-rgb: 90, 167, 255;
+  --accent-contrast: #04101f;
+  --hex-line: rgba(255, 255, 255, 0.05);
+  --hex-cell: rgba(90, 167, 255, 0.075);
+  --hex-site: rgba(255, 255, 255, 0.12);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 16px 40px rgba(0, 0, 0, 0.5);
+  --ok: #3fcf8e;
+  --warn: #f0b43c;
+}

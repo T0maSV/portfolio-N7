@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Functional diagram of the connected parking simulator</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0b63ce"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7b8089"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #c9ced6; stroke-width: 1.2; }
+      .srv { fill: #f4f7fb; stroke: #0b63ce; stroke-width: 1.2; }
+      .h { font-size: 13px; font-weight: 650; fill: #15171a; }
+      .s { font-size: 11.5px; fill: #545a63; }
+      .m { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.03em; }
+      .rf { stroke: #0b63ce; stroke-width: 1.6; fill: none; }
+      .wire { stroke: #7b8089; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+      .lrf { fill: #0b63ce; }
+      .lw { fill: #6b7079; }
+    </style>
+  </defs>
+  <rect width="800" height="420" fill="#ffffff"/>
+
+  <!-- Parking node -->
+  <rect class="box" x="20" y="36" width="200" height="104" rx="8"/>
+  <text class="h" x="34" y="60">Parking node</text>
+  <text class="s" x="34" y="80">ESP32 LoRa</text>
+  <text class="s" x="34" y="98">Hall · reed · infrared sensors</text>
+  <text class="s" x="34" y="116">6 LEDs (green = free, red = taken)</text>
+
+  <!-- Gateway -->
+  <rect class="box" x="312" y="52" width="140" height="72" rx="8"/>
+  <text class="h" x="326" y="78">LoRa gateway</text>
+  <text class="s" x="326" y="98">ESP32 LoRa</text>
+  <text class="s" x="326" y="114">checks the frame key</text>
+
+  <!-- Server -->
+  <rect class="srv" x="532" y="36" width="248" height="190" rx="8"/>
+  <text class="h" x="548" y="60">Raspberry Pi 3 · project server</text>
+  <text class="s" x="548" y="84">app.py · listens to 2 serial ports</text>
+  <text class="s" x="548" y="104">Flask web server · JSON API</text>
+  <text class="s" x="548" y="124">InfluxDB · sensor time series</text>
+  <text class="s" x="548" y="144">SQLite · users, badges, access log</text>
+  <line x1="548" y1="160" x2="764" y2="160" stroke="#d6dbe2"/>
+  <text class="s" x="548" y="182">LCD 16×2 on GPIO</text>
+  <text class="s" x="548" y="200">free spaces at the entrance</text>
+
+  <!-- Display -->
+  <rect class="box" x="532" y="300" width="248" height="72" rx="8"/>
+  <text class="h" x="548" y="326">Raspberry Pi 4 · shared screen</text>
+  <text class="s" x="548" y="346">touch screen, web browser</text>
+  <text class="s" x="548" y="362">live supervision dashboard</text>
+
+  <!-- Access control -->
+  <rect class="box" x="20" y="214" width="200" height="104" rx="8"/>
+  <text class="h" x="34" y="238">Access control node</text>
+  <text class="s" x="34" y="258">ESP32 · RC522 RFID reader</text>
+  <text class="s" x="34" y="276">servo barrier · HC-SR04 ultrasonic</text>
+  <text class="s" x="34" y="294">badge LEDs (allowed / refused)</text>
+
+  <!-- Badge -->
+  <rect class="box" x="70" y="372" width="100" height="32" rx="16"/>
+  <text class="s" x="120" y="392" text-anchor="middle">RFID badge</text>
+
+  <!-- Links -->
+  <path class="rf" d="M220 88 H310" marker-end="url(#a)"/>
+  <text class="m lrf" x="265" y="78" text-anchor="middle">LoRa</text>
+  <text class="m lrf" x="265" y="106" text-anchor="middle">870.3 MHz</text>
+
+  <path class="wire" d="M452 88 H530" marker-end="url(#g)"/>
+  <text class="m lw" x="491" y="78" text-anchor="middle">USB</text>
+  <text class="m lw" x="491" y="106" text-anchor="middle">serial</text>
+
+  <path class="wire" d="M220 266 H480 V196 H530" marker-start="url(#g)" marker-end="url(#g)"/>
+  <text class="m lw" x="350" y="256" text-anchor="middle">USB serial · badge UID ⇄ decision</text>
+
+  <path class="rf" d="M120 370 V320" marker-end="url(#a)"/>
+  <text class="m lrf" x="132" y="350">RFID 13.56 MHz</text>
+
+  <path class="rf" d="M656 298 V228" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="m lrf" x="668" y="256">Wi-Fi · HTTP</text>
+  <text class="m lw" x="668" y="272">JSON every 1 s</text>
+
+  <!-- Legend -->
+  <path class="rf" d="M300 396 H330"/>
+  <text class="s" x="338" y="400">wireless</text>
+  <path class="wire" d="M410 396 H440"/>
+  <text class="s" x="448" y="400">wired</text>
+</svg>

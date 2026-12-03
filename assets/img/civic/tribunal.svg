@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Scales of justice above an audience that votes, as in a people's tribunal">
+  <!-- "Le Procès de King-Kong": an interactive play staged as a people's tribunal where the audience is the jury.
+       Same dark style and accent blue as the other illustrations; no text, so it works in EN and FR. -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#1a2230"/>
+      <stop offset="1" stop-color="#0c0f15"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#6aa8ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6aa8ff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .line { stroke: #dbe7f7; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .accent { stroke: #6aa8ff; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .pan { fill: rgba(106,168,255,.14); stroke: #6aa8ff; stroke-width: 3; stroke-linejoin: round; }
+      .head { fill: #131a25; stroke: #6aa8ff; stroke-width: 2; }
+      .body { fill: #131a25; stroke: #3d82e0; stroke-width: 2; }
+      .bubble { fill: #131a25; stroke: #9fb4cf; stroke-width: 2; }
+      .dots { fill: #9fb4cf; }
+    </style>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- stage light -->
+  <path d="M250 0 L550 0 L700 470 L100 470 Z" fill="url(#spot)"/>
+
+  <!-- scales of justice, tilted: the case is still open -->
+  <path class="line" d="M400 70 v260 M350 330 h100 M375 330 v-12 h50 v12"/>
+  <polygon points="400,52 414,60 414,76 400,84 386,76 386,60" fill="#0b63ce" stroke="#6aa8ff" stroke-width="2"/>
+  <path class="accent" d="M260 120 L540 92"/>
+  <path class="line" d="M260 120 L222 210 M260 120 L298 210 M540 92 L502 182 M540 92 L578 182"/>
+  <path class="pan" d="M212 210 h96 a48 22 0 0 1 -96 0 z"/>
+  <path class="pan" d="M492 182 h96 a48 22 0 0 1 -96 0 z"/>
+
+  <!-- the audience is the jury: some vote, some speak -->
+  <g>
+    <path class="body" d="M70 600 v-60 a40 40 0 0 1 80 0 v60"/><circle class="head" cx="110" cy="498" r="24"/>
+    <path class="body" d="M190 600 v-70 a40 40 0 0 1 80 0 v70"/><circle class="head" cx="230" cy="488" r="24"/>
+    <path class="line" d="M262 520 l22 -70" /><circle cx="286" cy="444" r="8" fill="#6aa8ff"/>
+    <path class="body" d="M320 600 v-60 a40 40 0 0 1 80 0 v60"/><circle class="head" cx="360" cy="498" r="24"/>
+    <path class="body" d="M440 600 v-74 a40 40 0 0 1 80 0 v74"/><circle class="head" cx="480" cy="484" r="24"/>
+    <path class="line" d="M512 515 l20 -72" /><circle cx="534" cy="437" r="8" fill="#6aa8ff"/>
+    <path class="body" d="M570 600 v-62 a40 40 0 0 1 80 0 v62"/><circle class="head" cx="610" cy="496" r="24"/>
+    <path class="body" d="M690 600 v-68 a40 40 0 0 1 80 0 v68"/><circle class="head" cx="730" cy="490" r="24"/>
+  </g>
+  <!-- debate -->
+  <path class="bubble" d="M66 400 h92 a12 12 0 0 1 12 12 v34 a12 12 0 0 1 -12 12 h-52 l-18 16 v-16 h-22 a12 12 0 0 1 -12 -12 v-34 a12 12 0 0 1 12 -12 z"/>
+  <circle class="dots" cx="92" cy="429" r="4"/><circle class="dots" cx="112" cy="429" r="4"/><circle class="dots" cx="132" cy="429" r="4"/>
+  <path class="bubble" d="M640 394 h92 a12 12 0 0 1 12 12 v34 a12 12 0 0 1 -12 12 h-22 v16 l-18 -16 h-52 a12 12 0 0 1 -12 -12 v-34 a12 12 0 0 1 12 -12 z"/>
+  <circle class="dots" cx="666" cy="423" r="4"/><circle class="dots" cx="686" cy="423" r="4"/><circle class="dots" cx="706" cy="423" r="4"/>
+</svg>

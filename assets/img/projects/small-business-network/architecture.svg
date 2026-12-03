@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title>Functional diagram of the Thovia company network (SAE 201)</title>
+  <defs>
+    <style>
+      .box { fill: #ffffff; stroke: #c9ced6; stroke-width: 1.2; }
+      .srv { fill: #f4f7fb; stroke: #0b63ce; stroke-width: 1.2; }
+      .dmz { fill: #ffffff; stroke: #7b8089; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .h { font-size: 13px; font-weight: 650; fill: #15171a; }
+      .h2 { font-size: 12px; font-weight: 650; fill: #15171a; }
+      .s { font-size: 10.5px; fill: #545a63; }
+      .m { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.02em; }
+      .net { fill: #0b63ce; }
+      .lw { fill: #6b7079; }
+      .wire { stroke: #7b8089; stroke-width: 1.4; fill: none; }
+      .wan { stroke: #0b63ce; stroke-width: 1.8; fill: none; }
+    </style>
+  </defs>
+  <rect width="800" height="480" fill="#ffffff"/>
+
+  <!-- ISP -->
+  <rect class="box" x="580" y="24" width="208" height="112" rx="8"/>
+  <text class="h" x="594" y="48">ISP · public network</text>
+  <text class="s" x="594" y="68">9 routers · OSPF areas 0 and 1</text>
+  <text class="s" x="594" y="86">ISP web and DNS servers</text>
+  <text class="s" x="594" y="104">one ISP customer network</text>
+  <text class="m lw" x="594" y="124">200.0.0.0/24 services</text>
+
+  <!-- DMZ -->
+  <rect class="dmz" x="12" y="24" width="208" height="112" rx="8"/>
+  <text class="h" x="26" y="48">DMZ</text>
+  <text class="m net" x="26" y="66">172.16.0.0/29</text>
+  <text class="s" x="26" y="86">public web server .4</text>
+  <text class="s" x="26" y="104">public DNS server .2</text>
+  <text class="s" x="26" y="122">DMZ admin PC .3</text>
+
+  <!-- Router -->
+  <rect class="srv" x="276" y="40" width="248" height="80" rx="8"/>
+  <text class="h" x="290" y="64">Edge router · Cisco 2911</text>
+  <text class="s" x="290" y="84">NAT overload for all 7 private subnets</text>
+  <text class="s" x="290" y="102">static PAT: web :80 · DNS :53</text>
+
+  <path class="wan" d="M524 80 H578"/>
+  <text class="m net" x="551" y="72" text-anchor="middle">fibre</text>
+  <text class="m lw" x="551" y="96" text-anchor="middle">100/8</text>
+  <path class="wire" d="M276 80 H222"/>
+  <text class="m lw" x="249" y="72" text-anchor="middle">.1</text>
+
+  <!-- Core -->
+  <path class="wire" d="M400 120 V196"/>
+  <text class="m lw" x="410" y="162">10.0.0.0/30 · default route</text>
+  <rect class="srv" x="236" y="196" width="328" height="66" rx="8"/>
+  <text class="h" x="250" y="220">Core switch · Cisco 3650-24PS (layer 3)</text>
+  <text class="s" x="250" y="240">inter-VLAN routing · STP root bridge</text>
+  <text class="s" x="250" y="256">ACL: SSH only from the admin PC</text>
+
+  <!-- Access layer -->
+  <rect class="box" x="12" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="22" y="337">VLAN 10</text>
+  <text class="h2" x="22" y="354">Operations</text>
+  <text class="m net" x="22" y="372">192.168.0.0/27</text>
+  <text class="s" x="22" y="394">6 operator PCs</text>
+  <text class="s" x="22" y="412">2960-24TT</text>
+  <path class="wire" d="M262 262 L72 316"/>
+  <rect class="box" x="143" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="153" y="337">VLAN 20</text>
+  <text class="h2" x="153" y="354">Engineering</text>
+  <text class="m net" x="153" y="372">192.168.0.32/28</text>
+  <text class="s" x="153" y="394">6 engineer PCs</text>
+  <text class="s" x="153" y="412">2960-24TT</text>
+  <path class="wire" d="M317 262 L203 316"/>
+  <rect class="box" x="274" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="284" y="337">VLAN 30</text>
+  <text class="h2" x="284" y="354">Production</text>
+  <text class="m net" x="284" y="372">192.168.0.48/29</text>
+  <text class="s" x="284" y="394">4 PCs · 1 printer</text>
+  <text class="s" x="284" y="412">2960-24TT</text>
+  <path class="wire" d="M372 262 L334 316"/>
+  <rect class="srv" x="405" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="415" y="337">VLAN 40</text>
+  <text class="h2" x="415" y="354">Administration</text>
+  <text class="m net" x="415" y="372">192.168.0.56/29</text>
+  <text class="s" x="415" y="394">intranet · DNS · DHCP</text>
+  <text class="s" x="415" y="412">servers .59 to .61</text>
+  <path class="wire" d="M425 262 L463 316"/><path class="wire" d="M429 262 L467 316"/>
+  <rect class="box" x="536" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="546" y="337">VLAN 50</text>
+  <text class="h2" x="546" y="354">Office</text>
+  <text class="m net" x="546" y="372">192.168.0.64/29</text>
+  <text class="s" x="546" y="394">2 PCs · 1 printer</text>
+  <text class="s" x="546" y="412">2960-24TT</text>
+  <path class="wire" d="M482 262 L596 316"/>
+  <rect class="box" x="667" y="318" width="120" height="112" rx="8"/>
+  <text class="m lw" x="677" y="337">VLAN 60</text>
+  <text class="h2" x="677" y="354">Guests</text>
+  <text class="m net" x="677" y="372">192.168.1.0/24</text>
+  <text class="s" x="677" y="394">Wi-Fi access point</text>
+  <text class="s" x="677" y="412">IPs from DHCP</text>
+  <path class="wire" d="M537 262 L727 316"/>
+
+  <!-- Legend -->
+  <path class="wire" d="M12 458 H40"/>
+  <text class="s" x="48" y="462">each access switch has 2 uplinks, loops blocked by STP</text>
+  <path class="wire" d="M372 456 H400"/><path class="wire" d="M372 460 H400"/>
+  <text class="s" x="408" y="462">EtherChannel (LACP, 2 links)</text>
+  <path class="wan" d="M600 458 H628"/>
+  <text class="s" x="636" y="462">WAN</text>
+</svg>

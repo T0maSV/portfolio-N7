@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>No signal · 404</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 16px;
+      text-align: center; padding: 16px; background: #0c0d0f; color: #ececea;
+      font-family: "Inter", "Segoe UI", -apple-system, system-ui, sans-serif;
+    }
+    p { color: #a5a9b0; margin: 0; }
+    .mono { font: 500 11px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; color: #70757d; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: -.035em; font-weight: 600; }
+    a { justify-self: center; padding: 11px 18px; border-radius: 6px; background: #ececea; color: #0c0d0f; text-decoration: none; font-weight: 500; }
+    a:hover { background: #5aa7ff; color: #04101f; }
+  </style>
+</head>
+<body>
+  <p class="mono">Error 404 · No signal</p>
+  <h1>Out of coverage.</h1>
+  <p>This page doesn’t exist. / Cette page n’existe pas.</p>
+  <a id="home" href="./">Back to the portfolio</a>
+  <script>
+    // GitHub Pages: on a project site (user.github.io/<repo>/), the first path segment is the repo.
+    // Set BASE to '/' if the portfolio is deployed as a user site (<user>.github.io).
+    var BASE = (function () {
+      var seg = location.pathname.split('/').filter(Boolean);
+      return location.hostname.endsWith('github.io') && seg.length ? '/' + seg[0] + '/' : '/';
+    })();
+    document.getElementById('home').href = BASE;
+  </script>
+</body>
+</html>

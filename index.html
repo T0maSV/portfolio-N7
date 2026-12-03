@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thomas VIALON — ENSEEIHT · Thales</title>
+  <meta name="description" content="E-portfolio of Thomas VIALON, engineering student at ENSEEIHT and IVVQ Telecom 4G/5G apprentice engineer at Thales.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c0d0f">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!--
+    Pre-paint script: applies the saved (or system) theme and language
+    BEFORE the first render to avoid any flash. Keep it tiny and inline.
+  -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var theme = localStorage.getItem('pf-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        root.setAttribute('data-theme', theme);
+        var lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('pf-lang');
+        if (lang === 'en' || lang === 'fr') root.lang = lang;
+      } catch (e) { /* storage blocked: defaults apply */ }
+    })();
+  </script>
+
+  <!-- No external fonts, no trackers: system fonts keep the site fast and GDPR-friendly. -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/views.css">
+
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Decorative background: hexagonal radio cells (drawn by ui/backdrop.js) -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#welcome" id="brand"></a>
+
+      <!-- The six tabs: one page each, served by the hash router in main.js -->
+      <nav class="tabs" data-i18n-attr="aria-label:a11y.primaryNav" aria-label="Primary">
+        <ul id="nav-list"></ul>
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="controls">
+        <div class="seg" role="group" data-i18n-attr="aria-label:a11y.language" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+          <button type="button" data-lang="fr" lang="fr" aria-label="Français">FR</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme"></button>
+      </div>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- The current page (one of the six tabs), rendered by main.js -->
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <!-- Back to top (appears after the first screen) -->
+  <a class="to-top" id="to-top" href="#main" data-i18n-attr="aria-label:common.backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
+  </a>
+
+  <!-- Project case study (opened from #projects/<id>) -->
+  <dialog class="sheet" id="project-sheet" aria-labelledby="sheet-title"></dialog>
+
+  <!-- Full-size figure of a case study (click outside the image or Esc to go back) -->
+  <dialog class="lightbox" id="lightbox"></dialog>
+
+  <!-- PDF documents (CV, cover letter, job ad) open here instead of a new tab -->
+  <dialog class="doc-viewer" id="doc-viewer" aria-labelledby="doc-viewer-title"></dialog>
+
+  <!-- Bottom tab bar (mobile only) -->
+  <nav class="tabbar" data-i18n-attr="aria-label:a11y.primaryNav" aria-label="Primary">
+    <ul id="tabbar-list"></ul>
+  </nav>
+
+  <noscript>
+    <div class="noscript">This portfolio needs JavaScript to display its six sections. / Ce portfolio nécessite JavaScript.</div>
+  </noscript>
+</body>
+</html>

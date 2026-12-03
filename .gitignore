@@ -1,0 +1,19 @@
+# Course material — never publish it
+instructions/
+# Source files of past projects (subjects, reports, .pkt): only the figures used go in assets/
+SAE */
+
+# Local tooling (Claude Code, editors)
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+
+# Google Drive / OS files
+.tmp.drivedownload/
+.tmp.driveupload/
+desktop.ini
+.DS_Store
+Thumbs.db
+*.tmp
+~$*

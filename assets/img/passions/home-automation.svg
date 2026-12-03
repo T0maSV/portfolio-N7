@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Home Assistant hub linked to shutters, lights, gate, sensors and a wall tablet through a Zigbee mesh">
+  <!-- Home automation at home: a Home Assistant hub, a Zigbee mesh of devices and the planned wall tablet.
+       Dark night-sky background, like the other passion photos; accent blue of the site. Labels are proper names only (same in EN and FR). -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#1a2230"/>
+      <stop offset="1" stop-color="#0c0f15"/>
+    </radialGradient>
+    <style>
+      .mesh { stroke: #3d82e0; stroke-width: 1.6; stroke-dasharray: 5 6; fill: none; opacity: .75; }
+      .wire { stroke: #6aa8ff; stroke-width: 2.2; fill: none; }
+      .node { fill: #131a25; stroke: #6aa8ff; stroke-width: 2; }
+      .ico { stroke: #dbe7f7; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font: 600 15px ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .08em; fill: #9fb4cf; }
+      .hub-lbl { font: 600 17px -apple-system, "Inter", "Segoe UI", sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Zigbee mesh between devices -->
+  <path class="mesh" d="M170 150 L400 95 L630 150 L660 330 L560 480 L240 480 L140 330 Z"/>
+  <path class="mesh" d="M170 150 L140 330 M630 150 L660 330 M240 480 L140 330 M400 95 L170 150"/>
+
+  <!-- links to the hub -->
+  <path class="wire" d="M400 300 L170 150 M400 300 L400 95 M400 300 L630 150 M400 300 L660 330 M400 300 L560 480 M400 300 L240 480 M400 300 L140 330"/>
+
+  <!-- hub: pointy-top hexagon, like the portfolio portrait -->
+  <polygon points="400,222 468,261 468,339 400,378 332,339 332,261" fill="#0b63ce" stroke="#6aa8ff" stroke-width="2"/>
+  <path class="ico" d="M376 306 L400 286 L424 306 M382 302 L382 324 L418 324 L418 302"/>
+  <rect x="330" y="391" width="140" height="26" rx="4" fill="#161d29"/>
+  <text class="hub-lbl" x="400" y="410" text-anchor="middle">Home Assistant</text>
+
+  <!-- light (top) -->
+  <circle class="node" cx="400" cy="95" r="34"/>
+  <path class="ico" d="M400 78 a11 11 0 0 1 7 20 v6 h-14 v-6 a11 11 0 0 1 7 -20 z M394 111 h12"/>
+
+  <!-- shutter (top left) -->
+  <circle class="node" cx="170" cy="150" r="34"/>
+  <path class="ico" d="M154 134 h32 v32 h-32 z M154 142 h32 M154 150 h32 M154 158 h32"/>
+
+  <!-- gate (top right) -->
+  <circle class="node" cx="630" cy="150" r="34"/>
+  <path class="ico" d="M612 166 v-28 M648 166 v-28 M612 144 h36 M612 158 h36 M621 144 v14 M630 144 v14 M639 144 v14"/>
+
+  <!-- temperature sensor (left) -->
+  <circle class="node" cx="140" cy="330" r="34"/>
+  <path class="ico" d="M140 312 v22 M134 316 v18 a9 9 0 1 0 12 0 v-18 a6 6 0 0 0 -12 0"/>
+
+  <!-- door / motion sensor (right) -->
+  <circle class="node" cx="660" cy="330" r="34"/>
+  <path class="ico" d="M650 314 h14 v32 h-14 z M670 320 a12 12 0 0 1 0 20 M676 314 a20 20 0 0 1 0 32"/>
+
+  <!-- humidity sensor (bottom left) -->
+  <circle class="node" cx="240" cy="480" r="34"/>
+  <path class="ico" d="M240 462 C232 474 228 480 228 486 a12 12 0 0 0 24 0 C252 480 248 474 240 462 z"/>
+
+  <!-- wall tablet (bottom right): the planned dashboard -->
+  <circle class="node" cx="560" cy="480" r="34"/>
+  <path class="ico" d="M541 466 h38 v28 h-38 z M548 486 v-6 M556 486 v-12 M564 486 v-9 M572 486 v-15"/>
+
+  <text class="lbl" x="400" y="566" text-anchor="middle">ZIGBEE MESH</text>
+</svg>
