@@ -53,7 +53,7 @@ function map() {
     home: { name: profile.base.city, lat: profile.base.lat, lon: profile.base.lon },
     sites: p.map((m, i) => ({ id: m.id, n: `0${i + 1}`, name: m.city, lat: m.lat, lon: m.lon, labelAt: m.mapLabel })),
     label: t('mobility.mapLabel'),
-    caption: t('mobility.mapCaption', { n: p.length, semester: mobility.semester }),
+    caption: t('mobility.mapCaption', { n: p.length }),
     alt: t('mobility.mapAlt', { cities: p.map((m) => m.city).join(', '), home: profile.base.city }),
     legend: { home: t('mobility.mapHome'), site: t('mobility.mapSite'), link: t('mobility.mapLink') },
   });
@@ -97,7 +97,7 @@ export default {
 
     <div class="card frame requirement" data-reveal>
       <span class="mono">${esc(t('mobility.requirementKicker'))}</span>
-      <strong>${esc(t('mobility.requirement', { weeks: mobility.weeks, semester: mobility.semester }))}</strong>
+      <strong>${esc(t('mobility.requirement', { weeks: mobility.weeks, recommended: mobility.recommendedWeeks }))}</strong>
       <span class="muted">${esc(t('mobility.origin', { city: profile.base.city }))}</span>
     </div>
 

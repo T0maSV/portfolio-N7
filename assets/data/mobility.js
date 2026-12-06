@@ -1,6 +1,8 @@
 /**
  * MOBILITY — three international mobility projects.
- * Requirement for the diploma: 17 weeks abroad in S9.
+ * Requirement for the diploma: at least 9 weeks abroad, 12 recommended by the school (owner, 2026-12-06). An internal Thales mobility happens on company time
+ * (window: June to August 2028, owner 2026-12-06),
+ * so S9 is spent at N7 (owner, 2026-12-06; only a semester in a foreign university replaces S9).
  * For each: destination + period, reasons, and how it fits with your employer.
  * Check feasibility with your HR department and on Moodle.
  *
@@ -14,8 +16,8 @@
  * rail signalling, digital identity: far from telecoms).
  */
 export const mobility = {
-  weeks: 17,
-  semester: 'S9',
+  weeks: 9, // minimum
+  recommendedWeeks: 12,
   projects: [
     {
       id: 'rome',
@@ -24,7 +26,7 @@ export const mobility = {
       lat: 41.9028,
       lon: 12.4964,
       mapLabel: 'above', // Europe is crowded: Rome above, Madrid below-left
-      period: { en: 'S9 — Sept. 2028 to Jan. 2029', fr: 'S9 — sept. 2028 à janv. 2029' },
+      period: { en: 'June to August 2028, on company time', fr: 'Juin à août 2028, en période entreprise' },
       type: { en: 'Internal mobility within the Thales group', fr: 'Mobilité interne au sein du groupe Thales' },
       host: 'Thales Alenia Space Italia',
       feasibility: 'idea',
@@ -49,7 +51,7 @@ export const mobility = {
       country: { en: 'Canada', fr: 'Canada' },
       lat: 45.5019,
       lon: -73.5674,
-      period: { en: 'S9 — Sept. 2028 to Jan. 2029', fr: 'S9 — sept. 2028 à janv. 2029' },
+      period: { en: 'June to August 2028, on company time', fr: 'Juin à août 2028, en période entreprise' },
       type: { en: 'Internal mobility within the Thales group', fr: 'Mobilité interne au sein du groupe Thales' },
       host: 'Thales cortAIx',
       feasibility: 'idea',
@@ -75,7 +77,7 @@ export const mobility = {
       lat: 40.6,
       lon: -3.71,
       mapLabel: 'below-left',
-      period: { en: 'S9 — Sept. 2028 to Jan. 2029', fr: 'S9 — sept. 2028 à janv. 2029' },
+      period: { en: 'June to August 2028, on company time', fr: 'Juin à août 2028, en période entreprise' },
       type: { en: 'Internal mobility within the Thales group', fr: 'Mobilité interne au sein du groupe Thales' },
       host: 'Thales Alenia Space España (Tres Cantos)',
       feasibility: 'idea',

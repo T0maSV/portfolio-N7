@@ -9,6 +9,12 @@ Versioning scheme of this portfolio:
 | `v1.x` | Additions and fixes during the year |
 | `v2.x`, `v3.x`… | Major changes: new school year, new position, major project, redesign |
 
+## v1.1.0 — in progress
+
+- Career: second My Job Glasses interview written up (Thanusan Ramesh, Validation and Integration Lead at SNCF Réseau, 4 Dec. 2026): why, what I learnt, impact; the scheduled card is gone
+- Career: the specialty block now shows the S9 option I am aiming for (Embedded Systems and Industrial IoT) and the other options
+- Mobility: the three Thales mobilities happen on company time, from June to August 2028, not in S9 (S9 stays at N7); periods, lede, requirement and map caption corrected; the requirement is at least 9 weeks abroad, 12 recommended (the 17 weeks were wrong)
+
 ## v1.0.0 — 2026-12-03
 
 First public release: the repository goes public and GitHub Pages serves the site. The commit history before this version is squashed into one commit. README rewritten for the public repository (the site, its tabs, the code layout and the course checklist); empty .gitkeep files removed. The entries below were written during beta 2.

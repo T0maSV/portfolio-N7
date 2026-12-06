@@ -167,12 +167,12 @@ export const translations = {
 
     mobility: {
       title: 'Mobility.',
-      lede: 'Three international projects for my S9 semester — each with a destination, a period, and a clear link with my employer.',
+      lede: 'Three international projects inside the Thales group, on company time in summer 2028 — each with a destination, a period, and a clear link with my employer.',
       requirementKicker: 'Requirement',
-      requirement: '{weeks} weeks abroad in {semester}',
+      requirement: 'At least {weeks} weeks abroad ({recommended} recommended), on company time',
       origin: 'Distances measured from {city}',
       mapLabel: 'Destinations',
-      mapCaption: '{n} projects · {semester}',
+      mapCaption: '{n} projects · Thales group',
       mapAlt: 'World map: {home}, and my mobility projects in {cities}',
       mapHome: 'Home site',
       mapSite: 'Destination (click for details)',
@@ -383,12 +383,12 @@ export const translations = {
 
     mobility: {
       title: 'Mobilité.',
-      lede: 'Trois projets internationaux pour mon semestre S9 — chacun avec une destination, une période et un lien clair avec mon employeur.',
+      lede: 'Trois projets internationaux au sein du groupe Thales, en période entreprise à l’été 2028 — chacun avec une destination, une période et un lien clair avec mon employeur.',
       requirementKicker: 'Exigence',
-      requirement: '{weeks} semaines à l’étranger en {semester}',
+      requirement: 'Au moins {weeks} semaines à l’étranger ({recommended} conseillées), en période entreprise',
       origin: 'Distances mesurées depuis {city}',
       mapLabel: 'Destinations',
-      mapCaption: '{n} projets · {semester}',
+      mapCaption: '{n} projets · groupe Thales',
       mapAlt: 'Carte du monde : {home}, et mes projets de mobilité à {cities}',
       mapHome: 'Site de départ',
       mapSite: 'Destination (cliquer pour le détail)',

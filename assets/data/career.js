@@ -132,11 +132,16 @@ export const career = {
       period: { start: '2026-09', end: '2029-09' },
       place: { name: 'Toulouse (31)', lat: 43.6047, lon: 1.4442 },
       // The specialty (evaluation: "the specialty you are aiming for"), moved here from Projects by the owner on 2026-12-02
+      // S9 option chosen by the owner on 2026-12-06 (S9 is spent at N7: internal mobility happens on company time)
       specialty: {
-        title: { en: 'Computer Science and Telecommunications', fr: 'Informatique et Télécommunications' },
+        title: { en: 'S9 option: Embedded Systems and Industrial IoT', fr: 'Option S9 : Systèmes embarqués et IoT industriel' },
         text: {
-          en: 'My apprenticeship track at N7 is Computer Science and Telecommunications: it is the theory behind the 4G/5G integration and validation skills I use in my apprenticeship, and the base I need to move towards satellite and non-terrestrial networks (NTN).',
-          fr: 'Ma filière d’apprentissage à l’N7 est Informatique et Télécommunications : c’est la théorie derrière les compétences d’intégration et de validation 4G/5G que je mobilise en apprentissage, et la base dont j’ai besoin pour aller vers les réseaux satellitaires et non terrestres (NTN).',
+          en: 'My track at N7 is Computer Science and Telecommunications. For my ninth semester, I am aiming for the Embedded Systems and Industrial IoT option: it follows on from my BUT and the LoRaWAN network I worked on at EDF, it matches what I like to build, and it strengthens skills that stay useful for my professional project.',
+          fr: 'Ma filière à l’N7 est Informatique et Télécommunications. Pour mon semestre 9, je vise l’option Systèmes embarqués et IoT industriel : elle prolonge mon BUT et le réseau LoRaWAN sur lequel j’ai travaillé chez EDF, elle correspond à ce que j’aime construire, et elle consolide des compétences qui restent utiles pour mon projet professionnel.',
+        },
+        others: {
+          en: 'Other options: Software Systems · Big Data Infrastructure and IoT · Cybersecurity (TLS-SEC)',
+          fr: 'Autres options : Systèmes logiciels · Infrastructure du big data et IoT · Cybersécurité (TLS-SEC)',
         },
       },
     },
@@ -201,18 +206,34 @@ export const career = {
       },
     },
     {
-      // Scheduled, not held yet (owner, 2026-12-02): shown as a pending card with the appointment.
-      // After the interview: fill why / learnt / impact and remove `scheduled`.
-      scheduled: true,
-      name: 'Ramesh',
-      role: { en: 'Telecommunications Validation Lead', fr: 'Responsable de validation télécommunications' },
+      // Real interview (owner's notes, 2026-12-04); his public My Job Glasses profile filled in the role.
+      // Kept out: his personal reasons and his views on other employers.
+      name: 'Thanusan Ramesh',
+      role: { en: 'Validation and Integration Lead for the Cab-radio system', fr: 'Responsable validation et intégration du système Cabradio' },
       company: { en: 'SNCF Réseau', fr: 'SNCF Réseau' },
-      profile: 'https://app.myjobglasses.com/professionals/651576443be54a00b990955b',
+      profile: 'https://app.myjobglasses.com/professionals/651141b16bdf3300b8d0d68d',
       date: '2026-12-04',
-      time: '14:00 – 14:30',
       why: {
-        en: 'A path very close to mine: networks and telecoms up to a bachelor’s degree, then a computer science master’s; a 4G/5G mobile network validation engineer, now validation lead for an on-board radio system. I want to hear how he moved from IVVQ engineer to lead.',
-        fr: 'Un parcours très proche du mien : réseaux et télécoms jusqu’à bac+3, puis un master en informatique ; ingénieur validation réseau mobile 4G/5G, aujourd’hui responsable de validation d’un système radio embarqué. Je veux comprendre comment il est passé d’ingénieur IVVQ à responsable.',
+        en: 'A path very close to mine: networks and telecoms up to a bachelor’s degree, then computer science; a 4G/5G mobile network validation engineer, now validation lead for the on-board radio that train drivers use. I wanted to understand how he moved from IVVQ engineer to lead.',
+        fr: 'Un parcours très proche du mien : réseaux et télécoms jusqu’à bac+3, puis l’informatique ; ingénieur validation réseau mobile 4G/5G, aujourd’hui responsable de la validation de la radio embarquée des conducteurs de train. Je voulais comprendre comment il est passé d’ingénieur IVVQ à responsable.',
+      },
+      learnt: {
+        en: [
+          'His path: an apprenticeship at Orange in transmission networks; Orange hired him before he finished his studies, then a talent programme took him to an engineering degree, in computer science. He then became a 4G/5G IVVQ engineer and stayed nine years at Orange before joining SNCF Réseau.',
+          'As validation lead, he runs the lab, signs off the validation phases with the project manager and writes the test sheets. His advice: learn to build expertise fast, do not stay on one technology for life, and always prepare your departure by leaving your documents and training your successor.',
+          'Telecom recruitment is getting tighter: operators change strategy, cut staff and send work abroad. AI will change IVVQ: it is a new tool to learn, it helps to turn written requirements into tests, but it must be used with care, and it is not what will set people apart.',
+          'To stand out: technology watch on every field and on the markets you aim for (he even contributes to Wikipedia from his), soft skills, which matter almost more than anything today for employability, personal projects, and a CV that shows what you understood of the job. An IVVQ engineer has limited room to grow: the next step is validation lead.',
+        ],
+        fr: [
+          'Son parcours : une alternance chez Orange dans les réseaux de transmission ; Orange l’a embauché avant la fin de ses études, puis un programme talents l’a mené au diplôme d’ingénieur, en informatique. Il est ensuite devenu ingénieur IVVQ 4G/5G et a passé neuf ans chez Orange avant de rejoindre SNCF Réseau.',
+          'Comme responsable validation, il gère le laboratoire, valide les phases de validation avec le chef de projet et rédige les fiches de test. Ses conseils : apprendre à monter vite en compétence, ne pas rester sur une seule technologie toute sa vie et toujours préparer son départ en laissant ses documents et en formant son successeur.',
+          'Le recrutement dans les télécoms se tend : les opérateurs changent de stratégie, réduisent leurs effectifs et externalisent à l’étranger. L’IA va transformer l’IVVQ : c’est un nouvel outil à apprendre, elle aide à transformer des exigences rédigées en tests, mais s’utilise avec prudence, et ce n’est pas elle qui démarquera les gens.',
+          'Pour se démarquer : une veille technologique sur tous les domaines et sur les marchés visés (il contribue même à Wikipédia à partir de la sienne), les soft skills, presque plus importantes que tout aujourd’hui pour l’employabilité, des projets personnels, et un CV qui montre ce qu’on a compris du poste. Un ingénieur IVVQ a peu de perspectives d’évolution : l’étape suivante est responsable validation.',
+        ],
+      },
+      impact: {
+        en: 'It confirmed that IVVQ is a good base to build a career, but that I must not stay in one field: I will keep widening my skills. Since IVVQ alone offers little room to grow, I aim for validation lead and beyond. Learning to work with AI supports my choice of an internal mobility at Thales cortAIx, and his advice on technology watch backs up what I already do.',
+        fr: 'Cet échange m’a confirmé que l’IVVQ est une bonne base pour construire sa carrière, mais qu’il ne faut pas rester sur un seul domaine : je vais continuer à diversifier mes compétences. Comme l’IVVQ seule offre peu d’évolution, je vise le poste de responsable validation, puis au-delà. Développer mes compétences en IA conforte mon choix d’une mobilité interne chez Thales cortAIx, et ses conseils sur la veille technologique confortent ce que je fais déjà.',
       },
     },
   ],

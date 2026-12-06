@@ -266,7 +266,7 @@ function experience() {
         period: e.period,
         place: e.place,
         body: e.specialty
-          ? `<div class="xp-specialty"><p class="mono">${esc(t('projects.specialtyKicker'))}</p><p class="xp-specialty-title">${L(e.specialty.title)}</p><p>${L(e.specialty.text)}</p></div>`
+          ? `<div class="xp-specialty"><p class="mono">${esc(t('projects.specialtyKicker'))}</p><p class="xp-specialty-title">${L(e.specialty.title)}</p><p>${L(e.specialty.text)}</p>${e.specialty.others ? `<p class="muted">${L(e.specialty.others)}</p>` : ''}</div>`
           : '',
       }),
     )

@@ -16,7 +16,7 @@ Six onglets, comme demandé par les consignes :
 | **Welcome** | Photo, formation, poste d'apprenti, UVP |
 | **Projects** | Études de cas rédigées selon la méthode du rapport court (Class 4) |
 | **Career** | Parcours, LinkedIn, offre d'emploi visée, CV et lettre de motivation (EN et FR), entretiens My Job Glasses, elevator pitch |
-| **Mobility** | Trois projets de mobilité internationale au sein du groupe Thales (S9) |
+| **Mobility** | Trois projets de mobilité internationale au sein du groupe Thales (dernière année, en période entreprise) |
 | **Passions** | Ce que chaque passion dit de moi |
 | **Civic Engagement** | Engagements réalisés et heures cumulées (objectif : 40 h sur le cycle ingénieur) |
 
@@ -49,14 +49,14 @@ python3 -m http.server 8000
 
 puis ouvrir <http://localhost:8000>.
 
-## Consignes CAM L3 FISA — état au 3 décembre 2026
+## Consignes CAM L3 FISA — état au 6 décembre 2026
 
 - [x] Six onglets : Welcome · Projects · Career · Mobility · Passions · Civic Engagement
 - [x] Welcome : photo, ENSEEIHT et Thales SIX GTS France, poste d'apprenti
-- [x] Projects : études de cas selon la méthode Class 4 ; spécialité visée (dans Career)
+- [x] Projects : études de cas selon la méthode Class 4 ; spécialité visée, l'option de S9 (dans Career)
 - [x] Career : offre d'emploi réelle, CV et lettre adaptés en anglais et en français
 - [x] Career : profil LinkedIn à jour, lié depuis le portfolio
-- [ ] Career : deux entretiens My Job Glasses (le premier est fait, le second a lieu le 4 décembre 2026)
+- [x] Career : deux entretiens My Job Glasses (1er et 4 décembre 2026)
 - [ ] Career : elevator pitch vidéo, 3 min ± 30 s, en anglais (à venir)
 - [x] Mobility : trois projets (destination, période, raisons, lien avec l'employeur)
 - [x] Passions : photos et ce que chaque passion dit de moi
